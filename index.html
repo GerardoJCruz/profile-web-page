@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Name] | Cloud & Linux Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1f2937; line-height: 1.6; }
+    
+    /* Hero Banner */
+    header { background: linear-gradient(135deg, #161e2d 0%, #232f3e 100%); color: #fff; padding: 50px 20px; text-align: center; }
+    .profile-pic { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 4px solid #ff9900; margin-bottom: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+    header h1 { margin: 0; font-size: 2.1rem; letter-spacing: 0.5px; }
+    .subtitle { color: #d1d5db; font-size: 1.05rem; max-width: 650px; margin: 8px auto 18px; }
+    .badges { margin-bottom: 20px; }
+    .badge { display: inline-block; background: rgba(255, 153, 0, 0.15); border: 1px solid #ff9900; color: #ffb84d; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin: 4px; }
+    .social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .social-links a { display: inline-block; padding: 9px 16px; background: #ff9900; color: #111; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 0.9rem; transition: opacity 0.2s; }
+    .social-links a.secondary { background: transparent; border: 1px solid #9ca3af; color: #fff; }
+    .social-links a:hover { opacity: 0.85; }
+
+    /* Main Container */
+    .container { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+    section { margin-bottom: 45px; }
+    h2 { color: #161e2d; font-size: 1.5rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 8px; margin-bottom: 20px; }
+    .about-box { background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+
+    /* Project Grid */
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .project-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.07); display: flex; flex-direction: column; transition: transform 0.2s; }
+    .project-card:hover { transform: translateY(-4px); }
+    .project-cover { width: 100%; height: 180px; object-fit: cover; background: #e5e7eb; border-bottom: 1px solid #eee; }
+    .project-body { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
+    .category { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; color: #d97706; margin-bottom: 4px; }
+    .project-card h3 { margin: 0 0 8px; font-size: 1.2rem; color: #111827; }
+    .tags { font-size: 0.82rem; color: #2563eb; font-weight: 600; margin-bottom: 12px; }
+    .project-card p { font-size: 0.95rem; color: #4b5563; margin: 0 0 18px; flex-grow: 1; }
+    .btn { display: inline-block; text-align: center; padding: 10px 14px; background: #232f3e; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9rem; font-weight: 600; }
+    .btn:hover { background: #37475a; }
+
+    footer { text-align: center; padding: 25px; color: #6b7280; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src=Images/profile-picture.jpg alt="[Your Name]" class="profile-pic">
+    <h1>Gerardo J. Cruz</h1>
+    <div class="subtitle">Junior Solutions Architect & Linux Systems Administrator</div>
+    <div class="badges">
+      <span class="badge">AWS SAA-C03 Candidate</span>
+      <span class="badge">RHCSA EX200 Candidate</span>
+    </div>
+<div class="social-links">
+      <a href="https://linkedin.com/in/gerardo-j-cruz-b471733a6" target="_blank">LinkedIn Profile</a>
+      <a href="https://github.com/GerardoJCruz" target="_blank" class="secondary">GitHub Repositories</a>
+      <a href="mailto:gerardojcruz2022@gmail.com" class="secondary">Contact Me</a>
+	<a href="Gerardo_J_Cruz_Linux_Admin.pdf" download target="_blank" class="secondary">Download Resume</a>
+    
+</div>
+  </header>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-box">
+        <p>I am a Linux System Administrator and AWS Solutions Architect dedicated to building secure, scalable, and automated infrastructure. Currently, I'm  focused on mastering the Red Hat ecosystem (moving forward to get my RHCSA Certification) and bridging the gap between on-premise hardware and AWS cloud solutions. 
+	</p>
+	</br>
+	<p>
+My technical journey is defined by hands-on projects, from architecting hybrid disaster recovery environments to automating services self-healing. I thrive on 'breaking and fixing' systems to understand the underlying kernel and network mechanics. I strongly believe that facing troubleshoot scenarios are great opportunities for learning.
+</p>
+</br>
+<p>
+Core Stacks: Linux (RHEL/Alma/Debian), AWS (EC2/S3/EBS), LVM, Bash Scripting, Nginx, Rsyslog, Git & GitHub. 
+</br>
+Current Goal: RHCSA EX200 Certification (Target: June 2027) & AWS SAA-C03 Certification (Target: March 2027). 
+</br>
+Future Goals: AWS SysOps Administrator & AWS DevOps Engineer.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Cloud & Linux Projects</h2>
+      <div class="projects-grid">
+
+<!-- PROJECT CARD 1 (Copy from here to add a new project) -->
+          <div class="project-card">
+            <img src="Images/Hybrid-cloud-infrastructure.jpg" alt="Project 1 Architecture" class="project-cover">
+            <div class="project-body">
+              <div class="category">AWS Cloud Architecture</div>
+              <h3>Hybrid Web Infrastructure y subtítulo Disaster Recovery & Linux Security</h3>
+              <div class="tags">VPC • EC2 • Hybrid Infrastructure • Linux • Security Groups</div>
+              <p>A hands-on project emulating a secure, high-availability web environment, combining local servers for web serving/monitoring with AWS for a reverse proxy and disaster recove  ry, focusing on security, reliability, and observability.</p>
+              <a class="btn" href="[GitHub Repo Link]" target="_blank">View Architecture & Code on GitHub</a>
+            </div>
+          </div>
+          <!-- END PROJECT CARD 1 -->
+
+
+        <!-- PROJECT CARD 1 (Copy from here to add a new project) -->
+        <div class="project-card">
+          <img src="Images/multi-user-linux-server.jpg" alt="Project 1 Architecture" class="project-cover">
+          <div class="project-body">
+            <div class="category">Linus Administration</div>
+            <h3>Multi-User Linux Server With Role-Based Access & Automation.</h3>
+            <div class="tags">Systemd • User, Groups & Permissions • SSH & Keys • Cron Jobs • EC2 </div>
+            <p>This project simulates a real company's internal Linux server where multiple employees need secure access, logs must be monitored, permissions fixed, backups automated, and services kept running. </p>
+            <a class="btn" href="https://github.com/GerardoJCruz/Multi-user-Linux-Server-With-Role-Based-Access-Automation" target="_blank">View Architecture & Code on GitHub</a>
+          </div>
+        </div>
+        <!-- END PROJECT CARD 1 -->
+
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    Hosted on AWS Amplify • Built & Maintained by [Your Full Name]
+  </footer>
+
+</body>
+</html>
+
